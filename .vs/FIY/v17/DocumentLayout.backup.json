@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\FIY\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\fiy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\fiy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\yourguides.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\yourguides.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\yourguides.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\yourguides.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\guideinfo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\guideinfo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\guidecatalog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\guidecatalog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\editguidepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\editguidepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\createguidepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\createguidepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\aboutus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\aboutus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\editguidepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\editguidepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\createguidepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\createguidepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\guidecatalog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\guidecatalog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\services\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\services\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\guideinfo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\guideinfo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\models\\guide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\models\\guide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\models\\guidestep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\models\\guidestep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\aboutus.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\aboutus.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\resources\\images\\fiy_about.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\resources\\images\\fiy_about.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|c:\\users\\acer\\source\\repos\\fiy\\fiy\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD77D68-1B91-49B5-B4E8-F644A974BE8E}|FIY\\FIY.csproj|solutionrelative:fiy\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\HomePage.xaml",
+              "RelativeDocumentMoniker": "FIY\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\HomePage.xaml",
+              "RelativeToolTip": "FIY\\HomePage.xaml",
+              "ViewState": "AgIAAJEBAAAAAAAAAAAuwJoBAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T04:31:10.11Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutUs.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AboutUs.xaml",
+              "RelativeDocumentMoniker": "FIY\\AboutUs.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AboutUs.xaml",
+              "RelativeToolTip": "FIY\\AboutUs.xaml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwGEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T02:46:46.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditGuidePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\EditGuidePage.xaml",
+              "RelativeDocumentMoniker": "FIY\\EditGuidePage.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\EditGuidePage.xaml",
+              "RelativeToolTip": "FIY\\EditGuidePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T04:29:14.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FIY.csproj",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\FIY.csproj",
+              "RelativeDocumentMoniker": "FIY\\FIY.csproj",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\FIY.csproj",
+              "RelativeToolTip": "FIY\\FIY.csproj",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T03:28:42.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GuideInfo.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideInfo.xaml",
+              "RelativeDocumentMoniker": "FIY\\GuideInfo.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideInfo.xaml",
+              "RelativeToolTip": "FIY\\GuideInfo.xaml",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T11:58:03.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "YourGuides.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\YourGuides.xaml",
+              "RelativeDocumentMoniker": "FIY\\YourGuides.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\YourGuides.xaml",
+              "RelativeToolTip": "FIY\\YourGuides.xaml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwJIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T05:30:58.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "YourGuides.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\YourGuides.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\YourGuides.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\YourGuides.xaml.cs",
+              "RelativeToolTip": "FIY\\YourGuides.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswFkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:13:06.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateGuidePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\CreateGuidePage.xaml",
+              "RelativeDocumentMoniker": "FIY\\CreateGuidePage.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\CreateGuidePage.xaml",
+              "RelativeToolTip": "FIY\\CreateGuidePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T14:38:38.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuideCatalog.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideCatalog.xaml",
+              "RelativeDocumentMoniker": "FIY\\GuideCatalog.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideCatalog.xaml",
+              "RelativeToolTip": "FIY\\GuideCatalog.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T07:11:58.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditGuidePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\EditGuidePage.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\EditGuidePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\EditGuidePage.xaml.cs",
+              "RelativeToolTip": "FIY\\EditGuidePage.xaml.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAuwC4BAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:29:49.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateGuidePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\CreateGuidePage.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\CreateGuidePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\CreateGuidePage.xaml.cs",
+              "RelativeToolTip": "FIY\\CreateGuidePage.xaml.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAqwD4BAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:41:57.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GuideCatalog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideCatalog.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\GuideCatalog.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideCatalog.xaml.cs",
+              "RelativeToolTip": "FIY\\GuideCatalog.xaml.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAwwNkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:12:37.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\HomePage.xaml.cs",
+              "RelativeToolTip": "FIY\\HomePage.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAmwFQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:30:52.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FirebaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Services\\FirebaseHelper.cs",
+              "RelativeDocumentMoniker": "FIY\\Services\\FirebaseHelper.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Services\\FirebaseHelper.cs",
+              "RelativeToolTip": "FIY\\Services\\FirebaseHelper.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwHwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T02:03:42.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AppShell.xaml.cs",
+              "RelativeToolTip": "FIY\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:31:02.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AppShell.xaml",
+              "RelativeDocumentMoniker": "FIY\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AppShell.xaml",
+              "RelativeToolTip": "FIY\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T04:44:59.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GuideInfo.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideInfo.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\GuideInfo.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GuideInfo.xaml.cs",
+              "RelativeToolTip": "FIY\\GuideInfo.xaml.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwIoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:58:40.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Guide.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Models\\Guide.cs",
+              "RelativeDocumentMoniker": "FIY\\Models\\Guide.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Models\\Guide.cs",
+              "RelativeToolTip": "FIY\\Models\\Guide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:47:51.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "FIY\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\MauiProgram.cs",
+              "RelativeToolTip": "FIY\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:31:12.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "FIY\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "FIY\\Platforms\\Android\\AndroidManifest.xml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-04-29T13:25:22.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GuideStep.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Models\\GuideStep.cs",
+              "RelativeDocumentMoniker": "FIY\\Models\\GuideStep.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Models\\GuideStep.cs",
+              "RelativeToolTip": "FIY\\Models\\GuideStep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T06:18:03.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AboutUs.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AboutUs.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\AboutUs.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\AboutUs.xaml.cs",
+              "RelativeToolTip": "FIY\\AboutUs.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T02:52:40.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\App.xaml.cs",
+              "RelativeDocumentMoniker": "FIY\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\App.xaml.cs",
+              "RelativeToolTip": "FIY\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:30:57.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\App.xaml",
+              "RelativeDocumentMoniker": "FIY\\App.xaml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\App.xaml",
+              "RelativeToolTip": "FIY\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T03:24:41.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Services\\UserSession.cs",
+              "RelativeDocumentMoniker": "FIY\\Services\\UserSession.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Services\\UserSession.cs",
+              "RelativeToolTip": "FIY\\Services\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T02:02:47.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "fiy_about.png",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Resources\\Images\\fiy_about.png",
+              "RelativeDocumentMoniker": "FIY\\Resources\\Images\\fiy_about.png",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\Resources\\Images\\fiy_about.png",
+              "RelativeToolTip": "FIY\\Resources\\Images\\fiy_about.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-31T02:58:29.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "FIY\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\FIY\\FIY\\GlobalXmlns.cs",
+              "RelativeToolTip": "FIY\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:31:09.169Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

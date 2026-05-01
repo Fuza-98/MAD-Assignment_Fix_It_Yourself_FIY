@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:shell="clr-namespace:Microsoft.Maui.Controls;assembly=Microsoft.Maui.Controls"
+    x:Class="FIY.AboutUs"
+    shell:Shell.NavBarIsVisible="False"
+    BackgroundColor="#F2F7FC">
+
+    <Grid RowDefinitions="145,*"
+          BackgroundColor="#F2F7FC">
+
+        <!-- Header -->
+        <Grid Grid.Row="0"
+              BackgroundColor="{StaticResource PrimaryBlue}">
+
+            <!-- Decorative shapes -->
+            <Border BackgroundColor="#FFFFFF"
+                    Opacity="0.08"
+                    WidthRequest="120"
+                    HeightRequest="120"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 60"
+                    HorizontalOptions="End"
+                    VerticalOptions="Start"
+                    Margin="0,-20,-18,0"/>
+
+            <Border BackgroundColor="#FFFFFF"
+                    Opacity="0.05"
+                    WidthRequest="75"
+                    HeightRequest="75"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 38"
+                    HorizontalOptions="Start"
+                    VerticalOptions="End"
+                    Margin="-16,0,0,18"/>
+
+            <VerticalStackLayout VerticalOptions="End"
+                                 Spacing="4"
+                                 Margin="22,0,22,24">
+
+                <Label Text="About Us"
+                       TextColor="White"
+                       FontSize="28"
+                       FontAttributes="Bold"/>
+
+                <Label Text="Learn more about FIY and the purpose behind it"
+                       TextColor="#EAF4FF"
+                       FontSize="13"
+                       Opacity="0.96"/>
+            </VerticalStackLayout>
+        </Grid>
+
+        <!-- Content Body -->
+        <Border Grid.Row="1"
+                BackgroundColor="#F2F7FC"
+                StrokeThickness="0"
+                Padding="20,16,20,6"
+                Margin="0,-14,0,0"
+                StrokeShape="RoundRectangle 30,30,0,0">
+
+            <ScrollView>
+                <VerticalStackLayout Spacing="16"
+                                     Padding="0,8,0,0">
+
+                    <!-- App Intro Card -->
+                    <Border BackgroundColor="White"
+                            Stroke="#D9E7F7"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 22"
+                            Padding="18">
+
+                        <Border.Shadow>
+                            <Shadow Brush="#000000"
+                                    Opacity="0.08"
+                                    Radius="10"
+                                    Offset="0,3"/>
+                        </Border.Shadow>
+
+                        <VerticalStackLayout Spacing="12"
+                                             HorizontalOptions="Center">
+
+                            <Image Source="fiy_about.png"
+                                   WidthRequest="150"
+                                   HeightRequest="110"
+                                   Aspect="AspectFit"
+                                   HorizontalOptions="Center"/>
+
+                            <Border BackgroundColor="#EAF4FF"
+                                    StrokeThickness="0"
+                                    StrokeShape="RoundRectangle 12"
+                                    Padding="10,4"
+                                    HorizontalOptions="Center">
+                                <Label Text="Version 1.0"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="#2B6CB0"/>
+                            </Border>
+
+                            <Label Text="FIY: Fix It Yourself!"
+                                   FontSize="22"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"
+                                   HorizontalTextAlignment="Center"/>
+
+                            <Label Text="FIY is a mobile application that helps users discover, understand, and share practical repair guides for laptops, desktops, gaming consoles, and peripherals."
+                                   FontSize="14"
+                                   TextColor="#333333"
+                                   HorizontalTextAlignment="Center"
+                                   LineHeight="1.3"/>
+
+                            <Label Text="The app is designed to make repair knowledge easier to access for students, beginners, and everyday users who want to troubleshoot simple device problems in a practical and budget-conscious way."
+                                   FontSize="13"
+                                   TextColor="#5F6B78"
+                                   HorizontalTextAlignment="Center"
+                                   LineHeight="1.3"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Why FIY Matters -->
+                    <Border BackgroundColor="White"
+                            Stroke="#D9E7F7"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 22"
+                            Padding="18">
+
+                        <Border.Shadow>
+                            <Shadow Brush="#000000"
+                                    Opacity="0.07"
+                                    Radius="10"
+                                    Offset="0,3"/>
+                        </Border.Shadow>
+
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="Why FIY Matters"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"/>
+
+                            <Label Text="Many users face small device problems but do not always know where to begin. FIY aims to bridge that gap by providing clear, easy-to-understand repair guides with estimated cost and time information."
+                                   FontSize="13"
+                                   TextColor="#444444"
+                                   LineHeight="1.3"/>
+
+                            <Label Text="By encouraging self-learning and knowledge sharing, FIY helps users become more confident in solving minor issues on their own before relying on more expensive repair options."
+                                   FontSize="13"
+                                   TextColor="#444444"
+                                   LineHeight="1.3"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Features -->
+                    <Border BackgroundColor="White"
+                            Stroke="#D9E7F7"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 22"
+                            Padding="18">
+
+                        <Border.Shadow>
+                            <Shadow Brush="#000000"
+                                    Opacity="0.07"
+                                    Radius="10"
+                                    Offset="0,3"/>
+                        </Border.Shadow>
+
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="What Users Can Do"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"/>
+
+                            <Label Text="• Browse popular repair guides&#10;• Search and filter guides by category, keyword, budget, and estimated time&#10;• Read detailed repair instructions, safety notes, and required tools&#10;• Create and share personal repair guides&#10;• Manage previously shared guides in the Your Guides section"
+                                   FontSize="13"
+                                   TextColor="#444444"
+                                   LineHeight="1.35"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- SDG -->
+                    <Border BackgroundColor="#EEF8EE"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 14"
+                            Padding="12">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="Associated SDG"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="#2E7D32"/>
+                            <Label Text="SDG 4: Quality Education"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"/>
+                            <Label Text="FIY supports SDG 4 by making practical repair knowledge more accessible to students, beginners, and everyday users. Through clear guides, safety notes, and step-by-step instructions, the app encourages self-learning, problem-solving, and the development of useful technical skills in an easy and approachable way."
+                                   FontSize="12"
+                                   TextColor="#444444"
+                                   LineHeight="1.3"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- ESG -->
+                    <Border BackgroundColor="#F4F7FB"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 14"
+                            Padding="12">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="Associated ESG"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="#2B6CB0"/>
+                            <Label Text="Social and Environmental Impact"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"/>
+                            <Label Text="From an ESG perspective, FIY contributes mainly through its social impact by promoting accessible learning, digital skills development, and community knowledge sharing. At the same time, it also supports environmental awareness by encouraging users to repair and extend the lifespan of their devices instead of replacing them unnecessarily."
+                                   FontSize="12"
+                                   TextColor="#444444"
+                                   LineHeight="1.3"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Developer -->
+                    <Border BackgroundColor="White"
+                            Stroke="#D9E7F7"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 22"
+                            Padding="18">
+
+                        <Border.Shadow>
+                            <Shadow Brush="#000000"
+                                    Opacity="0.07"
+                                    Radius="10"
+                                    Offset="0,3"/>
+                        </Border.Shadow>
+
+                        <VerticalStackLayout Spacing="12">
+                            <Label Text="Developer"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="#1B1B1B"/>
+
+                            <Grid ColumnDefinitions="80,*"
+                                  ColumnSpacing="14">
+
+                                <!-- Developer Image -->
+                                <Border BackgroundColor="#EAF4FF"
+                                        StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 40"
+                                        WidthRequest="80"
+                                        HeightRequest="80"
+                                        HorizontalOptions="Start"
+                                        VerticalOptions="Start">
+
+                                    <Image Source="developer_photo.jpg"
+                                           Aspect="AspectFill"
+                                           WidthRequest="80"
+                                           HeightRequest="80"/>
+                                </Border>
+
+                                <!-- Developer Info -->
+                                <VerticalStackLayout Grid.Column="1"
+                                                     Spacing="6"
+                                                     VerticalOptions="Center">
+
+                                    <Label Text="Fauzan Zaidi"
+                                           FontSize="18"
+                                           FontAttributes="Bold"
+                                           TextColor="#1B1B1B"
+                                           LineBreakMode="WordWrap"/>
+
+                                    <Label Text="Developer of FIY: Fix It Yourself!"
+                                           FontSize="13"
+                                           TextColor="#5F6B78"
+                                           LineBreakMode="WordWrap"/>
+
+                                    <!-- About me -->
+                                    <Label Text="About Me"
+                                           FontSize="12"
+                                           FontAttributes="Bold"
+                                           TextColor="#2B6CB0"
+                                           Margin="0,4,0,0"/>
+
+                                    <Label Text="I am a 2nd year Software Engineering student currently studying in UNITEN. I'm born and raised in Selangor and I have a deep passion for technology and computers. 
+                                           Making this app has been very nostalgic as I always like to tinker and experiment with the inner workings of a device. This app aims to provide a similar
+                                           sense of satisfaction I felt when trying to fix computer devices and I hope it does just that"
+                                           FontSize="12"
+                                           TextColor="#444444"
+                                           LineHeight="1.3"
+                                           LineBreakMode="WordWrap"/>
+
+                                    <!-- Project contribution -->
+                                    <Label Text="About This Project"
+                                           FontSize="12"
+                                           FontAttributes="Bold"
+                                           TextColor="#2B6CB0"
+                                           Margin="0,4,0,0"/>
+
+                                    <Label Text="This project was developed as part of our CSNB5123 (Mobile Application Development) assignment. FIY aims to provide a simple, practical, and community-driven platform for repair knowledge sharing, especially for students."
+                                           FontSize="12"
+                                           TextColor="#444444"
+                                           LineHeight="1.3"
+                                           LineBreakMode="WordWrap"/>
+                                </VerticalStackLayout>
+                            </Grid>
+                        </VerticalStackLayout>
+                    </Border>
+
+                </VerticalStackLayout>
+            </ScrollView>
+        </Border>
+    </Grid>
+</ContentPage>

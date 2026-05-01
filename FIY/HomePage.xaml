@@ -1,0 +1,439 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:shell="clr-namespace:Microsoft.Maui.Controls;assembly=Microsoft.Maui.Controls"
+    x:Class="FIY.HomePage"
+    shell:Shell.NavBarIsVisible="False"
+    BackgroundColor="#F2F7FC">
+
+    <Grid>
+        <Grid RowDefinitions="290,*">
+
+            <!-- Header -->
+            <Grid Grid.Row="0"
+                  BackgroundColor="{StaticResource PrimaryBlue}">
+
+                <Border BackgroundColor="#FFFFFF"
+                        Opacity="0.08"
+                        WidthRequest="140"
+                        HeightRequest="140"
+                        StrokeThickness="0"
+                        StrokeShape="RoundRectangle 70"
+                        HorizontalOptions="End"
+                        VerticalOptions="Start"
+                        Margin="0,-25,-25,0"/>
+
+                <Border BackgroundColor="#FFFFFF"
+                        Opacity="0.06"
+                        WidthRequest="95"
+                        HeightRequest="95"
+                        StrokeThickness="0"
+                        StrokeShape="RoundRectangle 50"
+                        HorizontalOptions="Start"
+                        VerticalOptions="End"
+                        Margin="-20,0,0,35"/>
+
+                <VerticalStackLayout VerticalOptions="Center"
+                                     HorizontalOptions="Center"
+                                     Spacing="10"
+                                     Margin="24,38,24,50">
+
+                    <Border BackgroundColor="#FFFFFF"
+                            Opacity="0.18"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 16"
+                            Padding="12,6">
+                        <Label Text="Laptop • Desktop • Console • More"
+                               TextColor="White"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               HorizontalTextAlignment="Center"/>
+                    </Border>
+
+                    <Label Text="Fix It&#10;Yourself!"
+                           TextColor="White"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           LineHeight="1.04"/>
+
+                    <Label Text="Step-by-step computer repair guides from the community"
+                           TextColor="#EAF4FF"
+                           FontSize="14"
+                           HorizontalTextAlignment="Center"
+                           Opacity="0.95"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- Body -->
+            <Border Grid.Row="1"
+                    BackgroundColor="#F2F7FC"
+                    StrokeThickness="0"
+                    Padding="20,14"
+                    Margin="0,-30,0,0"
+                    StrokeShape="RoundRectangle 30,30,0,0">
+
+                <ScrollView>
+                    <VerticalStackLayout Spacing="18">
+
+                        <!-- Search Card -->
+                        <Border BackgroundColor="#FFFFFF"
+                                Stroke="#DCE8F7"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 22"
+                                Padding="12">
+                            <VerticalStackLayout Spacing="10">
+                                <Border BackgroundColor="#F4F7FB"
+                                        StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 22"
+                                        HeightRequest="46"
+                                        Padding="8,0">
+                                    <SearchBar x:Name="MainSearchBar"
+                                               Placeholder="e.g. replace laptop fan, clean PS4..."
+                                               BackgroundColor="Transparent"
+                                               PlaceholderColor="#8A8A8A"
+                                               TextColor="#222222"
+                                               FontSize="14"
+                                               Margin="0"
+                                               HeightRequest="46"
+                                               SearchButtonPressed="OnSearchPressed"/>
+                                </Border>
+                                <Label Text="Search by guide title, or browse by device type below."
+                                       FontSize="11"
+                                       TextColor="#7A8797"
+                                       Margin="2,0,0,0"/>
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <!-- What can you fix? -->
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="What do you need to fix?"
+                                   TextColor="#1B1B1B"
+                                   FontSize="17"
+                                   FontAttributes="Bold"/>
+
+                            <!-- Row 1: Laptop + Desktop -->
+                            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+
+                                <Border Grid.Column="0"
+                                        BackgroundColor="White"
+                                        Stroke="#D9E7F7"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 18"
+                                        Padding="0">
+                                    <Border.Shadow>
+                                        <Shadow Brush="#000000" Opacity="0.06" Radius="8" Offset="0,2"/>
+                                    </Border.Shadow>
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCategoryCardTapped" CommandParameter="Laptop"/>
+                                    </Border.GestureRecognizers>
+                                    <VerticalStackLayout Padding="14,16" Spacing="6" HorizontalOptions="Center">
+                                        <Label Text="💻" FontSize="34" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Laptop" FontSize="14" FontAttributes="Bold"
+                                               TextColor="#1B1B1B" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Screen, battery, fan, RAM..."
+                                               FontSize="11" TextColor="#78808A"
+                                               HorizontalTextAlignment="Center"
+                                               LineBreakMode="WordWrap"/>
+                                    </VerticalStackLayout>
+                                </Border>
+
+                                <Border Grid.Column="1"
+                                        BackgroundColor="White"
+                                        Stroke="#D9E7F7"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 18"
+                                        Padding="0">
+                                    <Border.Shadow>
+                                        <Shadow Brush="#000000" Opacity="0.06" Radius="8" Offset="0,2"/>
+                                    </Border.Shadow>
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCategoryCardTapped" CommandParameter="Desktop"/>
+                                    </Border.GestureRecognizers>
+                                    <VerticalStackLayout Padding="14,16" Spacing="6" HorizontalOptions="Center">
+                                        <Label Text="🖥️" FontSize="34" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Desktop" FontSize="14" FontAttributes="Bold"
+                                               TextColor="#1B1B1B" HorizontalTextAlignment="Center"/>
+                                        <Label Text="GPU, CPU paste, SSD, RAM..."
+                                               FontSize="11" TextColor="#78808A"
+                                               HorizontalTextAlignment="Center"
+                                               LineBreakMode="WordWrap"/>
+                                    </VerticalStackLayout>
+                                </Border>
+                            </Grid>
+
+                            <!-- Row 2: Console + Peripherals -->
+                            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+
+                                <Border Grid.Column="0"
+                                        BackgroundColor="White"
+                                        Stroke="#D9E7F7"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 18"
+                                        Padding="0">
+                                    <Border.Shadow>
+                                        <Shadow Brush="#000000" Opacity="0.06" Radius="8" Offset="0,2"/>
+                                    </Border.Shadow>
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCategoryCardTapped" CommandParameter="Console"/>
+                                    </Border.GestureRecognizers>
+                                    <VerticalStackLayout Padding="14,16" Spacing="6" HorizontalOptions="Center">
+                                        <Label Text="🎮" FontSize="34" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Console" FontSize="14" FontAttributes="Bold"
+                                               TextColor="#1B1B1B" HorizontalTextAlignment="Center"/>
+                                        <Label Text="PS4, Switch, Xbox fan, drift..."
+                                               FontSize="11" TextColor="#78808A"
+                                               HorizontalTextAlignment="Center"
+                                               LineBreakMode="WordWrap"/>
+                                    </VerticalStackLayout>
+                                </Border>
+
+                                <Border Grid.Column="1"
+                                        BackgroundColor="White"
+                                        Stroke="#D9E7F7"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 18"
+                                        Padding="0">
+                                    <Border.Shadow>
+                                        <Shadow Brush="#000000" Opacity="0.06" Radius="8" Offset="0,2"/>
+                                    </Border.Shadow>
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCategoryCardTapped" CommandParameter="Peripherals"/>
+                                    </Border.GestureRecognizers>
+                                    <VerticalStackLayout Padding="14,16" Spacing="6" HorizontalOptions="Center">
+                                        <Label Text="⌨️" FontSize="34" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Peripherals" FontSize="14" FontAttributes="Bold"
+                                               TextColor="#1B1B1B" HorizontalTextAlignment="Center"/>
+                                        <Label Text="Keyboard, mouse, chargers, cables..."
+                                               FontSize="11" TextColor="#78808A"
+                                               HorizontalTextAlignment="Center"
+                                               LineBreakMode="WordWrap"/>
+                                    </VerticalStackLayout>
+                                </Border>
+                            </Grid>
+
+                        </VerticalStackLayout>
+
+                        <!-- Browse All button -->
+                        <Border BackgroundColor="#EEF6FF"
+                                Stroke="#C8DEFF"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 18"
+                                Padding="0">
+                            <Button Text="🔍  Browse All Guides"
+                                    BackgroundColor="Transparent"
+                                    TextColor="#2C5FA8"
+                                    FontSize="15"
+                                    FontAttributes="Bold"
+                                    HeightRequest="52"
+                                    Clicked="OnBrowseCatalogClicked"/>
+                        </Border>
+
+                        <!-- Section Header -->
+                        <Grid ColumnDefinitions="*,Auto" VerticalOptions="Center">
+                            <VerticalStackLayout Spacing="2">
+                                <Label Text="Popular Guides"
+                                       TextColor="#1B1B1B"
+                                       FontSize="22"
+                                       FontAttributes="Bold"/>
+                                <Label Text="Guides with 100+ views from the community"
+                                       TextColor="#78808A"
+                                       FontSize="12"/>
+                            </VerticalStackLayout>
+                            <Border Grid.Column="1"
+                                    BackgroundColor="#EAF4FF"
+                                    StrokeThickness="0"
+                                    StrokeShape="RoundRectangle 14"
+                                    Padding="10,5"
+                                    VerticalOptions="Center">
+                                <Label Text="Trending"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="#2B6CB0"/>
+                            </Border>
+                        </Grid>
+
+                        <!-- Guide Cards -->
+                        <CollectionView ItemsSource="{Binding PopularGuides}"
+                                        SelectionMode="None">
+                            <CollectionView.EmptyView>
+                                <Border BackgroundColor="White"
+                                        Stroke="#DCE8F7"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 18"
+                                        Padding="24,28"
+                                        Margin="0,4,0,0">
+                                    <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                                        <Label Text="📭" FontSize="36" HorizontalTextAlignment="Center"/>
+                                        <Label Text="No popular guides yet"
+                                               FontSize="17" FontAttributes="Bold"
+                                               TextColor="#1B1B1B"
+                                               HorizontalTextAlignment="Center"/>
+                                        <Label Text="Be the first to share a guide with the community!"
+                                               FontSize="13" TextColor="#78808A"
+                                               HorizontalTextAlignment="Center"
+                                               LineBreakMode="WordWrap"/>
+                                    </VerticalStackLayout>
+                                </Border>
+                            </CollectionView.EmptyView>
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Stroke="#D9E7F7"
+                                            StrokeThickness="1"
+                                            BackgroundColor="White"
+                                            StrokeShape="RoundRectangle 22"
+                                            Padding="0"
+                                            Margin="0,0,0,14">
+
+                                        <Border.Shadow>
+                                            <Shadow Brush="#000000"
+                                                    Opacity="0.08"
+                                                    Radius="10"
+                                                    Offset="0,3"/>
+                                        </Border.Shadow>
+
+                                        <Border.GestureRecognizers>
+                                            <TapGestureRecognizer Tapped="OnGuideCardTapped"/>
+                                        </Border.GestureRecognizers>
+
+                                        <Grid ColumnDefinitions="8,*">
+                                            <BoxView Grid.Column="0" Color="#58A6FF" Margin="0"/>
+
+                                            <Grid Grid.Column="1"
+                                                  Padding="14"
+                                                  RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+                                                  ColumnDefinitions="*,Auto"
+                                                  RowSpacing="6">
+
+                                                <Label Text="{Binding Title}"
+                                                       Grid.Row="0"
+                                                       FontSize="17"
+                                                       FontAttributes="Bold"
+                                                       TextColor="#171717"
+                                                       LineBreakMode="WordWrap"
+                                                       MaxLines="2"
+                                                       Margin="0,0,8,0"/>
+
+                                                <VerticalStackLayout Grid.Row="0"
+                                                                     Grid.Column="1"
+                                                                     Spacing="4"
+                                                                     HorizontalOptions="End">
+                                                    <Border BackgroundColor="#EEF5FF"
+                                                            StrokeThickness="0"
+                                                            StrokeShape="RoundRectangle 10"
+                                                            Padding="8,3">
+                                                        <Label FontSize="11" TextColor="#2C5FA8">
+                                                            <Label.FormattedText>
+                                                                <FormattedString>
+                                                                    <Span Text="Budget: RM " FontAttributes="Bold"/>
+                                                                    <Span Text="{Binding Budget}"/>
+                                                                </FormattedString>
+                                                            </Label.FormattedText>
+                                                        </Label>
+                                                    </Border>
+                                                    <Border BackgroundColor="#F2F2F2"
+                                                            StrokeThickness="0"
+                                                            StrokeShape="RoundRectangle 10"
+                                                            Padding="8,3">
+                                                        <Label FontSize="11" TextColor="#555555">
+                                                            <Label.FormattedText>
+                                                                <FormattedString>
+                                                                    <Span Text="Est. " FontAttributes="Bold"/>
+                                                                    <Span Text="{Binding EtcDisplay}"/>
+                                                                </FormattedString>
+                                                            </Label.FormattedText>
+                                                        </Label>
+                                                    </Border>
+                                                </VerticalStackLayout>
+
+                                                <Grid Grid.Row="1"
+                                                      Grid.ColumnSpan="2"
+                                                      ColumnDefinitions="Auto,*,Auto"
+                                                      ColumnSpacing="8">
+                                                    <Border Grid.Column="0"
+                                                            BackgroundColor="#EAF4FF"
+                                                            StrokeThickness="0"
+                                                            StrokeShape="RoundRectangle 10"
+                                                            WidthRequest="20"
+                                                            HeightRequest="20"
+                                                            HorizontalOptions="Center"
+                                                            VerticalOptions="Center">
+                                                        <Label Text="•" TextColor="#2B6CB0" FontSize="16"
+                                                               HorizontalTextAlignment="Center"
+                                                               VerticalTextAlignment="Center"/>
+                                                    </Border>
+                                                    <Label Grid.Column="1"
+                                                           Text="{Binding Author}"
+                                                           FontSize="12"
+                                                           TextColor="#7C7C7C"
+                                                           VerticalTextAlignment="Center"/>
+                                                    <Border Grid.Column="2"
+                                                            BackgroundColor="#EEF5FF"
+                                                            StrokeThickness="0"
+                                                            StrokeShape="RoundRectangle 10"
+                                                            Padding="8,3"
+                                                            VerticalOptions="Center">
+                                                        <Label Text="{Binding Category}"
+                                                               FontSize="11"
+                                                               FontAttributes="Bold"
+                                                               TextColor="#2C5FA8"/>
+                                                    </Border>
+                                                </Grid>
+
+                                                <BoxView Grid.Row="2"
+                                                         Grid.ColumnSpan="2"
+                                                         HeightRequest="1"
+                                                         Color="#ECECEC"
+                                                         Margin="0,2,0,2"/>
+
+                                                <Label Text="{Binding Desc}"
+                                                       Grid.Row="3"
+                                                       Grid.ColumnSpan="2"
+                                                       FontSize="12"
+                                                       TextColor="#363636"
+                                                       LineBreakMode="TailTruncation"
+                                                       MaxLines="2"/>
+
+                                                <Grid Grid.Row="4"
+                                                      Grid.ColumnSpan="2"
+                                                      ColumnDefinitions="Auto,*"
+                                                      ColumnSpacing="10"
+                                                      Margin="0,2,0,0">
+                                                    <Border Grid.Column="0"
+                                                            BackgroundColor="#ECF8EE"
+                                                            StrokeThickness="0"
+                                                            StrokeShape="RoundRectangle 10"
+                                                            Padding="9,4">
+                                                        <Label FontSize="11" TextColor="#2E7D32">
+                                                            <Label.FormattedText>
+                                                                <FormattedString>
+                                                                    <Span Text="👁 " FontAttributes="Bold"/>
+                                                                    <Span Text="{Binding Views}"/>
+                                                                    <Span Text=" views"/>
+                                                                </FormattedString>
+                                                            </Label.FormattedText>
+                                                        </Label>
+                                                    </Border>
+                                                    <Label Grid.Column="1"
+                                                           Text="Tap to view guide →"
+                                                           FontSize="11"
+                                                           FontAttributes="Bold"
+                                                           TextColor="#58A6FF"
+                                                           HorizontalTextAlignment="End"
+                                                           VerticalTextAlignment="Center"/>
+                                                </Grid>
+
+                                            </Grid>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+
+                    </VerticalStackLayout>
+                </ScrollView>
+            </Border>
+        </Grid>
+    </Grid>
+</ContentPage>

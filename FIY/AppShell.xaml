@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="FIY.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:FIY"
+    Title="FIY">
+    <TabBar Shell.TabBarBackgroundColor="{StaticResource PrimaryBlue}"
+            Shell.TabBarTitleColor="White" Shell.TabBarDisabledColor="#99FFFFFF">
+        <Tab Title="Your Guides" Icon="guide.png">
+            <ShellContent
+        Title="Your Guides"
+        ContentTemplate="{DataTemplate local:YourGuides}"
+        Route="YourGuides" />
+        </Tab>
+        <Tab Title="Home" Icon="home.png">
+            <ShellContent
+                Title="Home"
+                ContentTemplate="{DataTemplate local:HomePage}"
+                Route="HomePage" />
+        </Tab>
+        <Tab Title="About Us" Icon="about.png">
+            <ShellContent
+        Title="About Us"
+        ContentTemplate="{DataTemplate local:AboutUs}"
+        Route="AboutUs" />
+        </Tab>
+        
+    </TabBar>
+    
+</Shell>

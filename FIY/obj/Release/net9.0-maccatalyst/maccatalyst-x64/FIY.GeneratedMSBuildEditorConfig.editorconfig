@@ -1,0 +1,85 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FIY
+build_property.ProjectDir = C:\Users\Acer\source\repos\FIY\FIY\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Acer/source/repos/FIY/FIY/AboutUs.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.AboutUs.xaml
+build_metadata.AdditionalFiles.TargetPath = AboutUs.xaml
+build_metadata.AdditionalFiles.RelativePath = AboutUs.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/CreateGuidePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.CreateGuidePage.xaml
+build_metadata.AdditionalFiles.TargetPath = CreateGuidePage.xaml
+build_metadata.AdditionalFiles.RelativePath = CreateGuidePage.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/EditGuidePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.EditGuidePage.xaml
+build_metadata.AdditionalFiles.TargetPath = EditGuidePage.xaml
+build_metadata.AdditionalFiles.RelativePath = EditGuidePage.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/GuideCatalog.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.GuideCatalog.xaml
+build_metadata.AdditionalFiles.TargetPath = GuideCatalog.xaml
+build_metadata.AdditionalFiles.RelativePath = GuideCatalog.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/GuideInfo.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.GuideInfo.xaml
+build_metadata.AdditionalFiles.TargetPath = GuideInfo.xaml
+build_metadata.AdditionalFiles.RelativePath = GuideInfo.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/HomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.HomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = HomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = HomePage.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/Acer/source/repos/FIY/FIY/YourGuides.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FIY.YourGuides.xaml
+build_metadata.AdditionalFiles.TargetPath = YourGuides.xaml
+build_metadata.AdditionalFiles.RelativePath = YourGuides.xaml
